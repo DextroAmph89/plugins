@@ -8,6 +8,7 @@ members  = [
   "platform-indicators",
   "relationship-notifier",
   "reviewdb",
+  "role-color-everywhere",
   "server-details",
   "shader-background",
   "show-all-message-buttons",
