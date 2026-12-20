@@ -264,7 +264,7 @@ dependencies = [
 
 [[package]]
 name = "server-details"
-version = "1.0.7"
+version = "1.0.8"
 dependencies = [
  "sunbird-sdk 0.8.5 (git+https://github.com/sunbird-tools/sunbird?rev=441d5de4d900a3e859b3a45ff912db5763d029c8)",
 ]

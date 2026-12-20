@@ -807,7 +807,7 @@ impl Page {
       }
       header.insert(&title, None);
       root.insert(&header, None);
-      let nav = node(Component::Column(stack(Space::None, Align::Stretch)))?;
+      let nav = node(Component::Column(stack(Space::Sm, Align::Stretch)))?;
       let tabs = node(Component::Row(stack(Space::Sm, Align::Center)))?;
       let mut buttons = Vec::with_capacity(TABS.len());
       for (index, (tag, _)) in TABS.into_iter().enumerate() {
@@ -885,7 +885,7 @@ struct ServerDetails;
    grants: [gateway, discord_read],
    settings: Options,
    description: "Right-click a server for Server Info, friends, blocked and ignored users. Optionally show details on hover.",
-   version: "1.0.7",
+   version: "1.0.8",
    author: "TheKingOppaiDragon",
    // The SDK this plugin pins is newer than the workspace's: its markup and
    // server icon nodes load only on Sunbird built from that commit on.
